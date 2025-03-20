@@ -1,0 +1,41 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.0 effective-5.10 (swiftlang-6.0.0.9.10 clang-1600.0.26.2)
+// swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name SAMFoundation
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+import ApptentiveKit
+import ExtensionUtils
+import Foundation
+@_exported import SAMFoundation
+import SAPFoundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @objcMembers @_Concurrency.MainActor public class SAMSecureStore : ObjectiveC.NSObject {
+  @objc @_Concurrency.MainActor public init(config: Swift.String)
+  @objc @_Concurrency.MainActor public func updateConfig(_ config: Swift.String)
+  @objc @_Concurrency.MainActor public func putStringValue(key: Swift.String, value: Swift.String)
+  @objc @_Concurrency.MainActor public func putIntegerValue(key: Swift.String, value: Swift.Int)
+  @objc @_Concurrency.MainActor public func putLongValue(key: Swift.String, value: Swift.Int64)
+  @objc @_Concurrency.MainActor public func putFloatValue(key: Swift.String, value: Swift.Float)
+  @objc @_Concurrency.MainActor public func putBooleanValue(key: Swift.String, value: Swift.Bool)
+  @objc @_Concurrency.MainActor public func getStringValue(key: Swift.String) -> Swift.String?
+  @_Concurrency.MainActor public func getIntegerValue(key: Swift.String) -> Swift.Int?
+  @_Concurrency.MainActor public func getLongValue(key: Swift.String) -> Swift.Int64?
+  @_Concurrency.MainActor public func getFloatValue(key: Swift.String) -> Swift.Float?
+  @_Concurrency.MainActor public func getBooleanValue(key: Swift.String) -> Swift.Bool?
+  @objc @_Concurrency.MainActor public func getStringValueOrDefault(key: Swift.String, defaultValue: Swift.String) -> Swift.String
+  @objc @_Concurrency.MainActor public func getIntegerValueOrDefault(key: Swift.String, defaultValue: Swift.Int) -> Swift.Int
+  @objc @_Concurrency.MainActor public func getLongValueOrDefault(key: Swift.String, defaultValue: Swift.Int64) -> Swift.Int64
+  @objc @_Concurrency.MainActor public func getFloatValueOrDefault(key: Swift.String, defaultValue: Swift.Float) -> Swift.Float
+  @objc @_Concurrency.MainActor public func getBooleanValueOrDefault(key: Swift.String, defaultValue: Swift.Bool) -> Swift.Bool
+  @objc @_Concurrency.MainActor public func reset()
+  @objc deinit
+}
+@objc @objcMembers @_Concurrency.MainActor public class Analytics : ObjectiveC.NSObject {
+  @objc @_Concurrency.MainActor public init(userData: Swift.String)
+  @objc @_Concurrency.MainActor public func logEvent(_ event: Swift.String)
+  @objc deinit
+}
+extension SAMFoundation.SAMSecureStore : Swift.Sendable {}
+extension SAMFoundation.Analytics : Swift.Sendable {}

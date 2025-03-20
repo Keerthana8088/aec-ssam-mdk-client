@@ -1,0 +1,1091 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "SAMFoundation",
+    "printedName": "SAMFoundation",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "ExtensionUtils",
+        "printedName": "ExtensionUtils",
+        "declKind": "Import",
+        "moduleName": "SAMFoundation",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SAMSecureStore",
+        "printedName": "SAMSecureStore",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(config:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SAMSecureStore",
+                "printedName": "SAMFoundation.SAMSecureStore",
+                "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)initWithConfig:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC6configACSS_tcfc",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "updateConfig",
+            "printedName": "updateConfig(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)updateConfig:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC12updateConfigyySSF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "putStringValue",
+            "printedName": "putStringValue(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)putStringValueWithKey:value:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC14putStringValue3key5valueySS_SStF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "putIntegerValue",
+            "printedName": "putIntegerValue(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)putIntegerValueWithKey:value:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC15putIntegerValue3key5valueySS_SitF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "putLongValue",
+            "printedName": "putLongValue(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)putLongValueWithKey:value:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC12putLongValue3key5valueySS_s5Int64VtF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "putFloatValue",
+            "printedName": "putFloatValue(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)putFloatValueWithKey:value:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC13putFloatValue3key5valueySS_SftF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "putBooleanValue",
+            "printedName": "putBooleanValue(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)putBooleanValueWithKey:value:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC15putBooleanValue3key5valueySS_SbtF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getStringValue",
+            "printedName": "getStringValue(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)getStringValueWithKey:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC14getStringValue3keySSSgSS_tF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIntegerValue",
+            "printedName": "getIntegerValue(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SAMFoundation14SAMSecureStoreC15getIntegerValue3keySiSgSS_tF",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC15getIntegerValue3keySiSgSS_tF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLongValue",
+            "printedName": "getLongValue(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int64?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SAMFoundation14SAMSecureStoreC12getLongValue3keys5Int64VSgSS_tF",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC12getLongValue3keys5Int64VSgSS_tF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getFloatValue",
+            "printedName": "getFloatValue(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Float?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SAMFoundation14SAMSecureStoreC13getFloatValue3keySfSgSS_tF",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC13getFloatValue3keySfSgSS_tF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getBooleanValue",
+            "printedName": "getBooleanValue(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SAMFoundation14SAMSecureStoreC15getBooleanValue3keySbSgSS_tF",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC15getBooleanValue3keySbSgSS_tF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getStringValueOrDefault",
+            "printedName": "getStringValueOrDefault(key:defaultValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)getStringValueOrDefaultWithKey:defaultValue:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC23getStringValueOrDefault3key07defaultF0S2S_SStF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIntegerValueOrDefault",
+            "printedName": "getIntegerValueOrDefault(key:defaultValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)getIntegerValueOrDefaultWithKey:defaultValue:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC24getIntegerValueOrDefault3key07defaultF0SiSS_SitF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLongValueOrDefault",
+            "printedName": "getLongValueOrDefault(key:defaultValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)getLongValueOrDefaultWithKey:defaultValue:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC21getLongValueOrDefault3key07defaultF0s5Int64VSS_AHtF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getFloatValueOrDefault",
+            "printedName": "getFloatValueOrDefault(key:defaultValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)getFloatValueOrDefaultWithKey:defaultValue:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC22getFloatValueOrDefault3key07defaultF0SfSS_SftF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getBooleanValueOrDefault",
+            "printedName": "getBooleanValueOrDefault(key:defaultValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)getBooleanValueOrDefaultWithKey:defaultValue:",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC24getBooleanValueOrDefault3key07defaultF0SbSS_SbtF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "reset",
+            "printedName": "reset()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)reset",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreC5resetyyF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SAMSecureStore",
+                "printedName": "SAMFoundation.SAMSecureStore",
+                "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore(im)init",
+            "mangledName": "$s13SAMFoundation14SAMSecureStoreCACycfc",
+            "moduleName": "SAMFoundation",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@SAMFoundation@objc(cs)SAMSecureStore",
+        "mangledName": "$s13SAMFoundation14SAMSecureStoreC",
+        "moduleName": "SAMFoundation",
+        "declAttributes": [
+          "AccessControl",
+          "Custom",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ApptentiveKit",
+        "printedName": "ApptentiveKit",
+        "declKind": "Import",
+        "moduleName": "SAMFoundation",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExtensionUtils",
+        "printedName": "ExtensionUtils",
+        "declKind": "Import",
+        "moduleName": "SAMFoundation"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SAMFoundation"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Analytics",
+        "printedName": "Analytics",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(userData:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Analytics",
+                "printedName": "SAMFoundation.Analytics",
+                "usr": "c:@M@SAMFoundation@objc(cs)Analytics"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SAMFoundation@objc(cs)Analytics(im)initWithUserData:",
+            "mangledName": "$s13SAMFoundation9AnalyticsC8userDataACSS_tcfc",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "logEvent",
+            "printedName": "logEvent(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SAMFoundation@objc(cs)Analytics(im)logEvent:",
+            "mangledName": "$s13SAMFoundation9AnalyticsC8logEventyySSF",
+            "moduleName": "SAMFoundation",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Analytics",
+                "printedName": "SAMFoundation.Analytics",
+                "usr": "c:@M@SAMFoundation@objc(cs)Analytics"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SAMFoundation@objc(cs)Analytics(im)init",
+            "mangledName": "$s13SAMFoundation9AnalyticsCACycfc",
+            "moduleName": "SAMFoundation",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@SAMFoundation@objc(cs)Analytics",
+        "mangledName": "$s13SAMFoundation9AnalyticsC",
+        "moduleName": "SAMFoundation",
+        "declAttributes": [
+          "AccessControl",
+          "Custom",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExtensionUtils",
+        "printedName": "ExtensionUtils",
+        "declKind": "Import",
+        "moduleName": "SAMFoundation",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SAPFoundation",
+        "printedName": "SAPFoundation",
+        "declKind": "Import",
+        "moduleName": "SAMFoundation"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 149,
+      "length": 8,
+      "value": "\"STRING\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 177,
+      "length": 9,
+      "value": "\"INTEGER\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 203,
+      "length": 6,
+      "value": "\"LONG\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 227,
+      "length": 7,
+      "value": "\"FLOAT\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 254,
+      "length": 9,
+      "value": "\"BOOLEAN\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 435,
+      "length": 5,
+      "value": "\"key\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 461,
+      "length": 6,
+      "value": "\"type\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 498,
+      "length": 17,
+      "value": "\"is_cache_enable\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 712,
+      "length": 14,
+      "value": "\"storage_name\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 755,
+      "length": 15,
+      "value": "\"storage_alias\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/StorageConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 795,
+      "length": 10,
+      "value": "\"entities\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/Analytics\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 262,
+      "length": 11,
+      "value": "\"Analytics\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/Analytics\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 405,
+      "length": 28,
+      "value": "\"IOS-SAP-ASSET-MANAGER-6433\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/Analytics\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 601,
+      "length": 34,
+      "value": "\"fce847c5e38aa7f032c20e2bb69a5254\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/SAPFoundationSecureStore.swift",
+      "kind": "StringLiteral",
+      "offset": 544,
+      "length": 26,
+      "value": "\"SAPFoundationSecureStore\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/SAPFoundationSecureStore.swift",
+      "kind": "StringLiteral",
+      "offset": 641,
+      "length": 18,
+      "value": "\"SAMFoundation_DB\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/SAPFoundationSecureStore.swift",
+      "kind": "StringLiteral",
+      "offset": 736,
+      "length": 23,
+      "value": "\"com.sap.SAMFoundation\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-zuerich\/_work\/1\/s\/src\/xcode\/SAMFoundation\/SAMFoundation\/SecureStore\/SAPFoundationSecureStore.swift",
+      "kind": "StringLiteral",
+      "offset": 797,
+      "length": 18,
+      "value": "\"SFDefaultStorage\""
+    }
+  ]
+}
