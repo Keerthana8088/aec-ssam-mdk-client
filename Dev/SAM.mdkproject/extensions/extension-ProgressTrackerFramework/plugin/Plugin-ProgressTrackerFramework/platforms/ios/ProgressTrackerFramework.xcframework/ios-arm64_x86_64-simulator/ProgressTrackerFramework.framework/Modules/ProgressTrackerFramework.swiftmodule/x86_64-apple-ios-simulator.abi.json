@@ -1,0 +1,2299 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "ProgressTrackerFramework",
+    "printedName": "ProgressTrackerFramework",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ProgressTrackerBridge",
+        "printedName": "ProgressTrackerBridge",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "createWithDelegate",
+            "printedName": "createWithDelegate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProgressTrackerDelegate",
+                "printedName": "any ProgressTrackerFramework.ProgressTrackerDelegate",
+                "usr": "c:@M@ProgressTrackerFramework@objc(pl)ProgressTrackerDelegate"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)createWithDelegate:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC18createWithDelegateySo6UIViewCSgAA0abG0_pF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateConfig",
+            "printedName": "updateConfig(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)updateConfig:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC12updateConfigyySSF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateAllSteps",
+            "printedName": "updateAllSteps(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)updateAllSteps:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC14updateAllStepsyySSF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getAllSteps",
+            "printedName": "getAllSteps()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)getAllSteps",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC11getAllStepsSSSgyF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "dispose",
+            "printedName": "dispose()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)dispose",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC7disposeyyF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getStep",
+            "printedName": "getStep(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)getStep:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC7getStepySSSiF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addStep",
+            "printedName": "addStep(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)addStep:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC7addStepyySSF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeStep",
+            "printedName": "removeStep(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)removeStep:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC10removeStepyySiF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateStep",
+            "printedName": "updateStep(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)updateStep:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC10updateStepyySSF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setSelection",
+            "printedName": "setSelection(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)setSelection:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC12setSelectionySbSiF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "focusOnStep",
+            "printedName": "focusOnStep(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)focusOnStep:",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC11focusOnStepyySiF",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProgressTrackerBridge",
+                "printedName": "ProgressTrackerFramework.ProgressTrackerBridge",
+                "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge(im)init",
+            "mangledName": "$s24ProgressTrackerFramework0aB6BridgeCACycfc",
+            "moduleName": "ProgressTrackerFramework",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@ProgressTrackerFramework@objc(cs)ProgressTrackerBridge",
+        "mangledName": "$s24ProgressTrackerFramework0aB6BridgeC",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "AccessControl",
+          "Custom",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "StepControlConfiguration",
+        "printedName": "StepControlConfiguration",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(isRightToLeft:isCompactMode:isIndexVisible:isCentered:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "StepControlConfiguration",
+                "printedName": "ProgressTrackerFramework.StepControlConfiguration",
+                "usr": "s:24ProgressTrackerFramework24StepControlConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:24ProgressTrackerFramework24StepControlConfigurationV13isRightToLeft0G11CompactMode0G12IndexVisible0G8CenteredACSb_S3btcfc",
+            "mangledName": "$s24ProgressTrackerFramework24StepControlConfigurationV13isRightToLeft0G11CompactMode0G12IndexVisible0G8CenteredACSb_S3btcfc",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "StepControlConfiguration",
+                "printedName": "ProgressTrackerFramework.StepControlConfiguration",
+                "usr": "s:24ProgressTrackerFramework24StepControlConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:24ProgressTrackerFramework24StepControlConfigurationV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s24ProgressTrackerFramework24StepControlConfigurationV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "ProgressTrackerFramework",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:24ProgressTrackerFramework24StepControlConfigurationV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s24ProgressTrackerFramework24StepControlConfigurationV6encode2toys7Encoder_p_tKF",
+            "moduleName": "ProgressTrackerFramework",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:24ProgressTrackerFramework24StepControlConfigurationV",
+        "mangledName": "$s24ProgressTrackerFramework24StepControlConfigurationV",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "StepsInfo",
+        "printedName": "StepsInfo",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(currentActiveStepIndex:steps:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "StepsInfo",
+                "printedName": "ProgressTrackerFramework.StepsInfo",
+                "usr": "s:24ProgressTrackerFramework9StepsInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[ProgressTrackerFramework.Step]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Step",
+                    "printedName": "ProgressTrackerFramework.Step",
+                    "usr": "s:24ProgressTrackerFramework4StepV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:24ProgressTrackerFramework9StepsInfoV22currentActiveStepIndex5stepsACSi_SayAA0H0VGtcfc",
+            "mangledName": "$s24ProgressTrackerFramework9StepsInfoV22currentActiveStepIndex5stepsACSi_SayAA0H0VGtcfc",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "StepsInfo",
+                "printedName": "ProgressTrackerFramework.StepsInfo",
+                "usr": "s:24ProgressTrackerFramework9StepsInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:24ProgressTrackerFramework9StepsInfoV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s24ProgressTrackerFramework9StepsInfoV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "ProgressTrackerFramework",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:24ProgressTrackerFramework9StepsInfoV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s24ProgressTrackerFramework9StepsInfoV6encode2toys7Encoder_p_tKF",
+            "moduleName": "ProgressTrackerFramework",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:24ProgressTrackerFramework9StepsInfoV",
+        "mangledName": "$s24ProgressTrackerFramework9StepsInfoV",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExtensionUtils",
+        "printedName": "ExtensionUtils",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Step",
+        "printedName": "Step",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "State",
+            "printedName": "State",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "notVisited",
+                "printedName": "notVisited",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(ProgressTrackerFramework.Step.State.Type) -> ProgressTrackerFramework.Step.State",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "ProgressTrackerFramework.Step.State.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO10notVisitedyA2EmF",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO10notVisitedyA2EmF",
+                "moduleName": "ProgressTrackerFramework"
+              },
+              {
+                "kind": "Var",
+                "name": "visitedButNotCompleted",
+                "printedName": "visitedButNotCompleted",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(ProgressTrackerFramework.Step.State.Type) -> ProgressTrackerFramework.Step.State",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "ProgressTrackerFramework.Step.State.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO22visitedButNotCompletedyA2EmF",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO22visitedButNotCompletedyA2EmF",
+                "moduleName": "ProgressTrackerFramework"
+              },
+              {
+                "kind": "Var",
+                "name": "completed",
+                "printedName": "completed",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(ProgressTrackerFramework.Step.State.Type) -> ProgressTrackerFramework.Step.State",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "ProgressTrackerFramework.Step.State.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO9completedyA2EmF",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO9completedyA2EmF",
+                "moduleName": "ProgressTrackerFramework"
+              },
+              {
+                "kind": "Var",
+                "name": "error",
+                "printedName": "error",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(ProgressTrackerFramework.Step.State.Type) -> ProgressTrackerFramework.Step.State",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "ProgressTrackerFramework.Step.State.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO5erroryA2EmF",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO5erroryA2EmF",
+                "moduleName": "ProgressTrackerFramework"
+              },
+              {
+                "kind": "Var",
+                "name": "disabled",
+                "printedName": "disabled",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(ProgressTrackerFramework.Step.State.Type) -> ProgressTrackerFramework.Step.State",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "ProgressTrackerFramework.Step.State.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO8disabledyA2EmF",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO8disabledyA2EmF",
+                "moduleName": "ProgressTrackerFramework"
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(rawValue:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "ProgressTrackerFramework.Step.State?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO8rawValueAESgSi_tcfc",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO8rawValueAESgSi_tcfc",
+                "moduleName": "ProgressTrackerFramework",
+                "implicit": true,
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Var",
+                "name": "rawValue",
+                "printedName": "rawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO8rawValueSivp",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO8rawValueSivp",
+                "moduleName": "ProgressTrackerFramework",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:24ProgressTrackerFramework4StepV5StateO8rawValueSivg",
+                    "mangledName": "$s24ProgressTrackerFramework4StepV5StateO8rawValueSivg",
+                    "moduleName": "ProgressTrackerFramework",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "allCases",
+                "printedName": "allCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[ProgressTrackerFramework.Step.State]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "State",
+                        "printedName": "ProgressTrackerFramework.Step.State",
+                        "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:24ProgressTrackerFramework4StepV5StateO8allCasesSayAEGvpZ",
+                "mangledName": "$s24ProgressTrackerFramework4StepV5StateO8allCasesSayAEGvpZ",
+                "moduleName": "ProgressTrackerFramework",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Nonisolated"
+                ],
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[ProgressTrackerFramework.Step.State]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:24ProgressTrackerFramework4StepV5StateO8allCasesSayAEGvgZ",
+                    "mangledName": "$s24ProgressTrackerFramework4StepV5StateO8allCasesSayAEGvgZ",
+                    "moduleName": "ProgressTrackerFramework",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:24ProgressTrackerFramework4StepV5StateO",
+            "mangledName": "$s24ProgressTrackerFramework4StepV5StateO",
+            "moduleName": "ProgressTrackerFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "enumRawTypeName": "Int",
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "RawRepresentable",
+                "printedName": "RawRepresentable",
+                "children": [
+                  {
+                    "kind": "TypeWitness",
+                    "name": "RawValue",
+                    "printedName": "RawValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:SY",
+                "mangledName": "$sSY"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Decodable",
+                "printedName": "Decodable",
+                "usr": "s:Se",
+                "mangledName": "$sSe"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Encodable",
+                "printedName": "Encodable",
+                "usr": "s:SE",
+                "mangledName": "$sSE"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CaseIterable",
+                "printedName": "CaseIterable",
+                "children": [
+                  {
+                    "kind": "TypeWitness",
+                    "name": "AllCases",
+                    "printedName": "AllCases",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[ProgressTrackerFramework.Step.State]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "State",
+                            "printedName": "ProgressTrackerFramework.Step.State",
+                            "usr": "s:24ProgressTrackerFramework4StepV5StateO"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:s12CaseIterableP",
+                "mangledName": "$ss12CaseIterableP"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Step",
+                "printedName": "ProgressTrackerFramework.Step",
+                "usr": "s:24ProgressTrackerFramework4StepV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:24ProgressTrackerFramework4StepV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s24ProgressTrackerFramework4StepV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "ProgressTrackerFramework",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:24ProgressTrackerFramework4StepV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s24ProgressTrackerFramework4StepV6encode2toys7Encoder_p_tKF",
+            "moduleName": "ProgressTrackerFramework",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:24ProgressTrackerFramework4StepV",
+        "mangledName": "$s24ProgressTrackerFramework4StepV",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ProgressTrackerDelegate",
+        "printedName": "ProgressTrackerDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onCreate",
+            "printedName": "onCreate()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(pl)ProgressTrackerDelegate(im)onCreate",
+            "mangledName": "$s24ProgressTrackerFramework0aB8DelegateP8onCreateyyF",
+            "moduleName": "ProgressTrackerFramework",
+            "genericSig": "<τ_0_0 where τ_0_0 : ProgressTrackerFramework.ProgressTrackerDelegate>",
+            "sugared_genericSig": "<Self where Self : ProgressTrackerFramework.ProgressTrackerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onStepSelected",
+            "printedName": "onStepSelected(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(pl)ProgressTrackerDelegate(im)onStepSelected:",
+            "mangledName": "$s24ProgressTrackerFramework0aB8DelegateP14onStepSelectedyySSF",
+            "moduleName": "ProgressTrackerFramework",
+            "genericSig": "<τ_0_0 where τ_0_0 : ProgressTrackerFramework.ProgressTrackerDelegate>",
+            "sugared_genericSig": "<Self where Self : ProgressTrackerFramework.ProgressTrackerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "localizedValue",
+            "printedName": "localizedValue(_:params:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@ProgressTrackerFramework@objc(pl)ProgressTrackerDelegate(im)localizedValue:params:",
+            "mangledName": "$s24ProgressTrackerFramework0aB8DelegateP14localizedValue_6paramsSSSgSS_SStF",
+            "moduleName": "ProgressTrackerFramework",
+            "genericSig": "<τ_0_0 where τ_0_0 : ProgressTrackerFramework.ProgressTrackerDelegate>",
+            "sugared_genericSig": "<Self where Self : ProgressTrackerFramework.ProgressTrackerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Optional",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@ProgressTrackerFramework@objc(pl)ProgressTrackerDelegate",
+        "mangledName": "$s24ProgressTrackerFramework0aB8DelegateP",
+        "moduleName": "ProgressTrackerFramework",
+        "genericSig": "<τ_0_0 : ObjectiveC.NSObjectProtocol>",
+        "sugared_genericSig": "<Self : ObjectiveC.NSObjectProtocol>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "NibDesignable",
+        "printedName": "NibDesignable",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(coder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ProgressTrackerFramework.NibDesignable?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NibDesignable",
+                    "printedName": "ProgressTrackerFramework.NibDesignable",
+                    "usr": "c:@M@ProgressTrackerFramework@objc(cs)NibDesignable"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSCoder",
+                "printedName": "Foundation.NSCoder",
+                "usr": "c:objc(cs)NSCoder"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@ProgressTrackerFramework@objc(cs)NibDesignable(im)initWithCoder:",
+            "mangledName": "$s24ProgressTrackerFramework13NibDesignableC5coderACSgSo7NSCoderC_tcfc",
+            "moduleName": "ProgressTrackerFramework",
+            "overriding": true,
+            "objc_name": "initWithCoder:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Required",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@ProgressTrackerFramework@objc(cs)NibDesignable",
+        "mangledName": "$s24ProgressTrackerFramework13NibDesignableC",
+        "moduleName": "ProgressTrackerFramework",
+        "isOpen": true,
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "IBDesignable",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIView",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIView",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SkeletonViewExtended",
+            "printedName": "SkeletonViewExtended",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ExtendedType",
+                "printedName": "ExtendedType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:8SAPFiori20SkeletonViewExtendedP",
+            "mangledName": "$s8SAPFiori20SkeletonViewExtendedP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "FUIColorSchemeCustomizable",
+            "printedName": "FUIColorSchemeCustomizable",
+            "usr": "s:8SAPFiori26FUIColorSchemeCustomizableP",
+            "mangledName": "$s8SAPFiori26FUIColorSchemeCustomizableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SAPFiori",
+        "printedName": "SAPFiori",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "DeveloperToolsSupport",
+        "printedName": "DeveloperToolsSupport",
+        "declKind": "Import",
+        "moduleName": "ProgressTrackerFramework"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/API\/LocalizationService.swift",
+      "kind": "Array",
+      "offset": 857,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Extensions\/Bundle.swift",
+      "kind": "StringLiteral",
+      "offset": 224,
+      "length": 25,
+      "value": "\"com.sap.ProgressTracker\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 306,
+      "length": 15,
+      "value": "\"IsRightToLeft\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 351,
+      "length": 15,
+      "value": "\"IsCompactMode\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 397,
+      "length": 16,
+      "value": "\"IsIndexVisible\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 440,
+      "length": 12,
+      "value": "\"IsCentered\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 735,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 764,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 794,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepControlConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 819,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Separator\/StepSeparatorView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 830,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/ConfigDataObject.swift",
+      "kind": "StringLiteral",
+      "offset": 283,
+      "length": 8,
+      "value": "\"Config\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Utils\/CustomСodable.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1759,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Utils\/CustomСodable.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2276,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Utils\/CustomСodable.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2799,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepsInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 282,
+      "length": 19,
+      "value": "\"SelectedStepIndex\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/StepsInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 323,
+      "length": 7,
+      "value": "\"Steps\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Utils\/JsonSerializer.swift",
+      "kind": "StringLiteral",
+      "offset": 312,
+      "length": 25,
+      "value": "\"com.sap.ProgressTracker\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Progress Tracker\/ProgressTrackerViewDimensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2056,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Progress Tracker\/ProgressTrackerViewDimensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2517,
+      "length": 2,
+      "value": "48"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Progress Tracker\/ProgressTrackerViewDimensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2558,
+      "length": 2,
+      "value": "48"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Progress Tracker\/ProgressTrackerViewDimensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2790,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Progress Tracker\/ProgressTrackerViewDimensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2826,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/UpdateStep.swift",
+      "kind": "StringLiteral",
+      "offset": 274,
+      "length": 11,
+      "value": "\"StepIndex\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/UpdateStep.swift",
+      "kind": "StringLiteral",
+      "offset": 306,
+      "length": 6,
+      "value": "\"Step\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "IntegerLiteral",
+      "offset": 265,
+      "length": 22,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "IntegerLiteral",
+      "offset": 289,
+      "length": 9,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "IntegerLiteral",
+      "offset": 300,
+      "length": 5,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "IntegerLiteral",
+      "offset": 307,
+      "length": 8,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1205,
+      "length": 10,
+      "value": "\"Subtitle\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1240,
+      "length": 10,
+      "value": "\"Footnote\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1272,
+      "length": 7,
+      "value": "\"Title\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1301,
+      "length": 7,
+      "value": "\"State\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1336,
+      "length": 13,
+      "value": "\"IsMandatory\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1375,
+      "length": 11,
+      "value": "\"IsVisible\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1427,
+      "length": 14,
+      "value": "\"IsSelectable\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1467,
+      "length": 11,
+      "value": "\"ChapterId\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1507,
+      "length": 14,
+      "value": "\"IsSubchapter\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Models\/Step.swift",
+      "kind": "StringLiteral",
+      "offset": 1542,
+      "length": 6,
+      "value": "\"Icon\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 409,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1954,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "StringLiteral",
+      "offset": 1983,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2014,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2047,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2079,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3663,
+      "length": 6,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3671,
+      "length": 15,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3688,
+      "length": 22,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3712,
+      "length": 9,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3723,
+      "length": 5,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3730,
+      "length": 8,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-erfurt\/_work\/1\/s\/src\/xcode\/ProgressTrackerFramework\/Views\/Step Single View\/StepSingleView.swift",
+      "kind": "StringLiteral",
+      "offset": 4360,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/admin\/Library\/Developer\/Xcode\/DerivedData\/ProgressTrackerFramework-ctqyboheltzloubwzprpqrhmxxos\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ProgressTrackerFramework\/IntermediateBuildFilesPath\/ProgressTrackerFramework.build\/Release-iphonesimulator\/ProgressTrackerFramework.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 731,
+      "length": 11,
+      "value": "\"checkmark\""
+    }
+  ]
+}
