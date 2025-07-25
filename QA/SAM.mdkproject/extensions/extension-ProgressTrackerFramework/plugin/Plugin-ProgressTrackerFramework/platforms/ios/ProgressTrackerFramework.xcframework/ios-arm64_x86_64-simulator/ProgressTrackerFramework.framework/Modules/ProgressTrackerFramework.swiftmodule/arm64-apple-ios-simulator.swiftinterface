@@ -1,0 +1,69 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.0 effective-5.10 (swiftlang-6.0.0.9.10 clang-1600.0.26.2)
+// swift-module-flags: -target arm64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name ProgressTrackerFramework
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+import DeveloperToolsSupport
+import ExtensionUtils
+import Foundation
+import OSLog
+import SAPFiori
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @_inheritsConvenienceInitializers @objcMembers @_Concurrency.MainActor public class ProgressTrackerBridge : ObjectiveC.NSObject {
+  @objc @_Concurrency.MainActor public func createWithDelegate(_ delegate: any ProgressTrackerFramework.ProgressTrackerDelegate) -> UIKit.UIView?
+  @objc @_Concurrency.MainActor public func updateConfig(_ configString: Swift.String)
+  @objc @_Concurrency.MainActor public func updateAllSteps(_ stepsInfo: Swift.String)
+  @objc @_Concurrency.MainActor public func getAllSteps() -> Swift.String?
+  @objc @_Concurrency.MainActor public func dispose()
+  @objc @_Concurrency.MainActor public func getStep(_ index: Swift.Int) -> Swift.String
+  @objc @_Concurrency.MainActor public func addStep(_ stepInfo: Swift.String)
+  @objc @_Concurrency.MainActor public func removeStep(_ index: Swift.Int)
+  @objc @_Concurrency.MainActor public func updateStep(_ stepInfo: Swift.String)
+  @objc @_Concurrency.MainActor public func setSelection(_ index: Swift.Int) -> Swift.Bool
+  @objc @_Concurrency.MainActor public func focusOnStep(_ index: Swift.Int)
+  @_Concurrency.MainActor @objc override dynamic public init()
+  @objc deinit
+}
+public struct StepControlConfiguration : Swift.Codable {
+  public init(isRightToLeft: Swift.Bool = false, isCompactMode: Swift.Bool = false, isIndexVisible: Swift.Bool = true, isCentered: Swift.Bool = true)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct StepsInfo : Swift.Codable {
+  public init(currentActiveStepIndex: Swift.Int, steps: [ProgressTrackerFramework.Step])
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct Step : Swift.Codable {
+  public enum State : Swift.Int, Swift.Codable, Swift.CaseIterable {
+    case notVisited, visitedButNotCompleted, completed, error, disabled
+    public init?(rawValue: Swift.Int)
+    public typealias AllCases = [ProgressTrackerFramework.Step.State]
+    public typealias RawValue = Swift.Int
+    nonisolated public static var allCases: [ProgressTrackerFramework.Step.State] {
+      get
+    }
+    public var rawValue: Swift.Int {
+      get
+    }
+  }
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+@objc public protocol ProgressTrackerDelegate : ObjectiveC.NSObjectProtocol {
+  @objc optional func onCreate()
+  @objc optional func onStepSelected(_ selectedStep: Swift.String)
+  @objc optional func localizedValue(_ key: Swift.String, params: Swift.String) -> Swift.String?
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @IBDesignable @_Concurrency.MainActor @preconcurrency open class NibDesignable : UIKit.UIView {
+  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  @objc deinit
+}
+extension ProgressTrackerFramework.ProgressTrackerBridge : Swift.Sendable {}
+extension ProgressTrackerFramework.Step.State : Swift.Equatable {}
+extension ProgressTrackerFramework.Step.State : Swift.Hashable {}
+extension ProgressTrackerFramework.Step.State : Swift.RawRepresentable {}

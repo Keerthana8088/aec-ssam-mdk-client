@@ -1,0 +1,30 @@
+{
+  "AppName": "AECSSAM2410",
+  "AppDisplayName": "AEC SSAM QA",
+  "BundleID": "com.aec.SAM2410.qa",
+  "AppVersion": "2410.0.4",
+  "Externals": ["@nativescript/geolocation", "extension-LocationService", "extension-GenericWebView", "extension-SAMFoundation", "extension-MapAuthenticator", "uuid", "@nstudio/nativescript-dynatrace", "@nativescript/core/accessibility", "xml-js", "stream", "buffer", "emitter" ],
+  "NSPlugins": [
+                "@nativescript/geolocation@8.3.1",
+                "@nstudio/nativescript-dynatrace@1.0.1", 
+                "nativescript-webview-interface@1.4.4", 
+                "@nativescript/imagepicker@1.0.10", 
+                "/Users/keerthanal/Evora/Projects/Arkansas/Repo/aecc-sap-service-and-asset-manager-mdk-client/Dev/SAM.mdkproject/MirataExtensions/mirata-forms-mdk-nativescript-camera-plugin-2.0.1.tgz"
+                ],
+  "NPMPlugins": ["uuid@9.0.1", "nativescript-dev-xcode", "@nativescript/hook", "xml-js", "stream", "buffer", "emitter", "json2typescript@^1.4.1", "pako@^2.0.4"],
+  "UrlScheme": "samclient",
+  "SPMPackages": [
+    {
+      "name": "arcgis-maps-sdk-swift",
+      "libs": ["ArcGIS"],
+      "repositoryURL": "https://github.com/Esri/arcgis-maps-sdk-swift",
+      "version": "200.6.0"
+    },
+    {
+      "name": "ApptentiveKit",
+      "libs": ["ApptentiveKit"],
+      "repositoryURL": "https://github.com/apptentive/apptentive-kit-ios",
+      "version": "6.9.0"
+    }
+  ]
+}
