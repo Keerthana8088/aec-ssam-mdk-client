@@ -1,0 +1,11 @@
+framework module MapAuthenticator {
+  umbrella header "MapAuthenticator.h"
+  export *
+
+  module * { export * }
+}
+
+module MapAuthenticator.Swift {
+  header "MapAuthenticator-Swift.h"
+  requires objc
+}

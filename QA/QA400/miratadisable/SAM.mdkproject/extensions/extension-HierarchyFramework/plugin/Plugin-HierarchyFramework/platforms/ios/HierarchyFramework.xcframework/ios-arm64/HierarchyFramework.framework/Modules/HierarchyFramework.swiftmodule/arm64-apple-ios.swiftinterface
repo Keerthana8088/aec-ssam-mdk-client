@@ -1,0 +1,30 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.0 effective-5.10 (swiftlang-6.0.0.9.10 clang-1600.0.26.2)
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name HierarchyFramework
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+import ExtensionUtils
+import Foundation
+import SAPFiori
+import SAPMDC
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc public protocol HierarchyDelegate : ObjectiveC.NSObjectProtocol {
+  @objc optional func getObjects(_ params: Swift.String, type: Swift.String)
+  @objc optional func loadMoreItems(_ queryParams: Swift.String, pagingParams: Swift.String)
+  @objc optional func searchUpdated(_ queryParams: Swift.String, searchParams: Swift.String)
+  @objc optional func updateReturnValues(_ ids: Swift.String)
+  @objc optional func setReturnValues(_ ids: Swift.String)
+  @objc optional func getLocalizedValue(_ key: Swift.String, params: Swift.String) -> Swift.String
+  @objc optional func runAction(_ jsonString: Swift.String, type: Swift.String)
+  @objc optional func getIcons()
+}
+@objc @_inheritsConvenienceInitializers @objcMembers @_Concurrency.MainActor public class HierarchyBridge : ObjectiveC.NSObject {
+  @objc @_Concurrency.MainActor public func viewController(_ params: [Swift.String : Any], _ delegate: any HierarchyFramework.HierarchyDelegate) -> UIKit.UIViewController
+  @objc @_Concurrency.MainActor public func callback(_ params: [Swift.String : Any], _ type: Foundation.NSString)
+  @_Concurrency.MainActor @objc override dynamic public init()
+  @objc deinit
+}
+extension HierarchyFramework.HierarchyBridge : Swift.Sendable {}

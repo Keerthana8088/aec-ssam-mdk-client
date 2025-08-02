@@ -1,0 +1,568 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "MapAuthenticator",
+    "printedName": "MapAuthenticator",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MapAuthDelegate",
+        "printedName": "MapAuthDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onAuthResult",
+            "printedName": "onAuthResult(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MapAuthenticator@objc(pl)MapAuthDelegate(im)onAuthResult:",
+            "mangledName": "$s16MapAuthenticator0A12AuthDelegateP02onC6ResultyySSF",
+            "moduleName": "MapAuthenticator",
+            "genericSig": "<τ_0_0 where τ_0_0 : MapAuthenticator.MapAuthDelegate>",
+            "sugared_genericSig": "<Self where Self : MapAuthenticator.MapAuthDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Custom",
+              "Optional",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@MapAuthenticator@objc(pl)MapAuthDelegate",
+        "mangledName": "$s16MapAuthenticator0A12AuthDelegateP",
+        "moduleName": "MapAuthenticator",
+        "genericSig": "<τ_0_0 : ObjectiveC.NSObjectProtocol>",
+        "sugared_genericSig": "<Self : ObjectiveC.NSObjectProtocol>",
+        "declAttributes": [
+          "AccessControl",
+          "Custom",
+          "ObjC"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ArcGIS",
+        "printedName": "ArcGIS",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExtensionUtils",
+        "printedName": "ExtensionUtils",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EsriMapAuthenticator",
+        "printedName": "EsriMapAuthenticator",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "mapAuthDelegate",
+            "printedName": "mapAuthDelegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any MapAuthenticator.MapAuthDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MapAuthDelegate",
+                    "printedName": "any MapAuthenticator.MapAuthDelegate",
+                    "usr": "c:@M@MapAuthenticator@objc(pl)MapAuthDelegate"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(py)mapAuthDelegate",
+            "mangledName": "$s16MapAuthenticator04EsriaB0C15mapAuthDelegateAA0aeF0_pSgvp",
+            "moduleName": "MapAuthenticator",
+            "declAttributes": [
+              "HasInitialValue",
+              "Custom",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any MapAuthenticator.MapAuthDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MapAuthDelegate",
+                        "printedName": "any MapAuthenticator.MapAuthDelegate",
+                        "usr": "c:@M@MapAuthenticator@objc(pl)MapAuthDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(im)mapAuthDelegate",
+                "mangledName": "$s16MapAuthenticator04EsriaB0C15mapAuthDelegateAA0aeF0_pSgvg",
+                "moduleName": "MapAuthenticator",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any MapAuthenticator.MapAuthDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MapAuthDelegate",
+                        "printedName": "any MapAuthenticator.MapAuthDelegate",
+                        "usr": "c:@M@MapAuthenticator@objc(pl)MapAuthDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(im)setMapAuthDelegate:",
+                "mangledName": "$s16MapAuthenticator04EsriaB0C15mapAuthDelegateAA0aeF0_pSgvs",
+                "moduleName": "MapAuthenticator",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16MapAuthenticator04EsriaB0C15mapAuthDelegateAA0aeF0_pSgvM",
+                "mangledName": "$s16MapAuthenticator04EsriaB0C15mapAuthDelegateAA0aeF0_pSgvM",
+                "moduleName": "MapAuthenticator",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "runAuth",
+            "printedName": "runAuth(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(im)runAuth:",
+            "mangledName": "$s16MapAuthenticator04EsriaB0C7runAuthyySSF",
+            "moduleName": "MapAuthenticator",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "destroy",
+            "printedName": "destroy()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(im)destroy",
+            "mangledName": "$s16MapAuthenticator04EsriaB0C7destroyyyF",
+            "moduleName": "MapAuthenticator",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeAuth",
+            "printedName": "removeAuth(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(im)removeAuth:",
+            "mangledName": "$s16MapAuthenticator04EsriaB0C10removeAuthySbSSF",
+            "moduleName": "MapAuthenticator",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EsriMapAuthenticator",
+                "printedName": "MapAuthenticator.EsriMapAuthenticator",
+                "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator(im)init",
+            "mangledName": "$s16MapAuthenticator04EsriaB0CACycfc",
+            "moduleName": "MapAuthenticator",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@MapAuthenticator@objc(cs)EsriMapAuthenticator",
+        "mangledName": "$s16MapAuthenticator04EsriaB0C",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "AccessControl",
+          "Custom",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ArcGIS",
+        "printedName": "ArcGIS",
+        "declKind": "Import",
+        "moduleName": "MapAuthenticator",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/AuthConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 345,
+      "length": 11,
+      "value": "\"PortalURI\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/AuthConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 381,
+      "length": 10,
+      "value": "\"ClientID\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/AuthConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 419,
+      "length": 13,
+      "value": "\"RedirectURL\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/AuthConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 479,
+      "length": 32,
+      "value": "\"RefreshTokenExpirationInterval\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/EsriMapAuthenticator.swift",
+      "kind": "StringLiteral",
+      "offset": 284,
+      "length": 22,
+      "value": "\"EsriMapAuthenticator\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/EsriAuthInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 251,
+      "length": 11,
+      "value": "\"PortalURI\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 413,
+      "length": 13,
+      "value": "\"AccessToken\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 459,
+      "length": 14,
+      "value": "\"RefreshToken\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 508,
+      "length": 16,
+      "value": "\"ExpirationDate\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 571,
+      "length": 28,
+      "value": "\"RefreshTokenExpirationDate\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 779,
+      "length": 11,
+      "value": "\"IsSuccess\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 819,
+      "length": 14,
+      "value": "\"ErrorMessage\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/Model\/OnAuthResult.swift",
+      "kind": "StringLiteral",
+      "offset": 859,
+      "length": 11,
+      "value": "\"TokenInfo\""
+    },
+    {
+      "filePath": "\/Users\/admin\/hyperspace-mobile-nuernberg\/_work\/1\/s\/src\/xcode\/MapAuthenticator\/MapAuthenticator\/Esri\/EsriChallengeHandler.swift",
+      "kind": "Array",
+      "offset": 407,
+      "length": 2,
+      "value": "[]"
+    }
+  ]
+}
