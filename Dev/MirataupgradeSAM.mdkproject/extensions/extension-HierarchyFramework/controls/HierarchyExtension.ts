@@ -413,6 +413,7 @@ export class HierarchyExtension extends BaseExtension {
                 break;
             case 'MyEquipments':
                 filter = '(substringof(\'' + searchText + '\', tolower(EquipId)) eq true or ' +
+                          'substringof(\'' + searchText + '\', tolower(ZSortField)) eq true or ' +
                           'substringof(\'' + searchText + '\', tolower(EquipDesc)) eq true)';
                 targets[0].Target.QueryOptions = queryOptions + ' and ' + filter + '&$top=' + itemsPerPage;
                 break;
