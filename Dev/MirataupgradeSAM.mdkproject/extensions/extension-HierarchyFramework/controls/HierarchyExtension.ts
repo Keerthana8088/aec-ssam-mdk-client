@@ -408,7 +408,8 @@ export class HierarchyExtension extends BaseExtension {
         switch (params.PickerProperties.ListFilter) {
             case 'MyFunctionalLocations':
                 filter = '(substringof(\'' + searchText + '\', tolower(FuncLocId)) eq true or ' +
-                          'substringof(\'' + searchText + '\', tolower(FuncLocDesc)) eq true)';
+                         'substringof(\'' + searchText + '\', tolower(ZSortField)) eq true or ' +
+                         'substringof(\'' + searchText + '\', tolower(FuncLocDesc)) eq true)';
                 targets[0].Target.QueryOptions = queryOptions + ' and ' + filter + '&$top=' + itemsPerPage;
                 break;
             case 'MyEquipments':

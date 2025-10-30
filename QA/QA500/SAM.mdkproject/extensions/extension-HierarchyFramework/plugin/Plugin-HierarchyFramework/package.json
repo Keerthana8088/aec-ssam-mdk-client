@@ -1,6 +1,6 @@
 {
   "name":"extension-HierarchyFramework",
-  "version":"2410.0.4",
+  "version":"2410.0.5",
   "description":"A Hierarchy control plugin for MDK",
   "main":"index.js",
   "nativescript":{
